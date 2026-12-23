@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'my.sora'
+  compileSdk 34
+  defaultConfig { applicationId 'my.sora'; minSdk 26; targetSdk 33; versionCode 36; versionName '36.0' }
+}
